@@ -1,0 +1,73 @@
+k 2 14.578 0.999 0.998
+k 3 13.245 0.999 0.997
+k 4 12.218 0.999 0.998
+k 5 11.531 0.999 0.997
+k 6 10.863 0.98 0.809
+k 7 10.208 0.999 0.997
+k 8 9.724 0.999 0.998
+length_only 0.686 (0.655, 0.712)
+unigram_plus_length 0.721 (0.693, 0.747)
+nmf_k8_plus_length 0.723 (0.695, 0.749)
+bigram_plus_length 0.703 (0.672, 0.733)
+repeat_and_error_rates 0.705 (0.677, 0.731)
+first10_unigram 0.587 (0.553, 0.619)
+first10_bigram 0.593 (0.558, 0.629)
+gpt4o_only_unigram_plus_length 0.719 (0.688, 0.748)
+within S1 {'n_tasks': 131, 'mean_resolved': 0.15493069926770017, 'mean_unresolved': 0.19785187344152128, 'median_diff': -0.029990243909349457, 'frac_tasks_resolved_higher': 0.3816793893129771, 'frac_tasks_resolved_lower': 0.6183206106870229, 'wilcoxon_p': 0.0032772655238432783}
+within S2 {'n_tasks': 131, 'mean_resolved': 0.11427666923705854, 'mean_unresolved': 0.1497787655100979, 'median_diff': -0.01225951929879478, 'frac_tasks_resolved_higher': 0.3511450381679389, 'frac_tasks_resolved_lower': 0.5267175572519084, 'wilcoxon_p': 0.03076923311098374}
+within S3 {'n_tasks': 131, 'mean_resolved': 0.19474100394512958, 'mean_unresolved': 0.1774920415735373, 'median_diff': 0.017038079182517693, 'frac_tasks_resolved_higher': 0.5419847328244275, 'frac_tasks_resolved_lower': 0.44274809160305345, 'wilcoxon_p': 0.2489115701702791}
+within S4 {'n_tasks': 131, 'mean_resolved': 0.0458614463864737, 'mean_unresolved': 0.05275663745744822, 'median_diff': -0.0027325966672516375, 'frac_tasks_resolved_higher': 0.3511450381679389, 'frac_tasks_resolved_lower': 0.5419847328244275, 'wilcoxon_p': 0.04259960095763228}
+within S5 {'n_tasks': 131, 'mean_resolved': 0.11451617933545415, 'mean_unresolved': 0.10056413995352026, 'median_diff': 0.020894673174917146, 'frac_tasks_resolved_higher': 0.5648854961832062, 'frac_tasks_resolved_lower': 0.366412213740458, 'wilcoxon_p': 0.09447613222821599}
+within S6 {'n_tasks': 131, 'mean_resolved': 0.04586390005332679, 'mean_unresolved': 0.10556811770099217, 'median_diff': -0.009817208227319978, 'frac_tasks_resolved_higher': 0.2824427480916031, 'frac_tasks_resolved_lower': 0.5725190839694656, 'wilcoxon_p': 0.0001025893348021474}
+within S7 {'n_tasks': 131, 'mean_resolved': 0.19042000060235828, 'mean_unresolved': 0.10473002062465796, 'median_diff': 0.04667616143846151, 'frac_tasks_resolved_higher': 0.6106870229007634, 'frac_tasks_resolved_lower': 0.3053435114503817, 'wilcoxon_p': 2.2487666677012144e-06}
+within S8 {'n_tasks': 131, 'mean_resolved': 0.13939010117249875, 'mean_unresolved': 0.11125840373822493, 'median_diff': 0.016587761391800182, 'frac_tasks_resolved_higher': 0.5648854961832062, 'frac_tasks_resolved_lower': 0.3893129770992366, 'wilcoxon_p': 0.019309460020361588}
+within REPEAT_rate {'n_tasks': 131, 'mean_resolved': 0.024099437830847188, 'mean_unresolved': 0.05636666220113956, 'median_diff': -0.007352941176470588, 'frac_tasks_resolved_higher': 0.1984732824427481, 'frac_tasks_resolved_lower': 0.5114503816793893, 'wilcoxon_p': 6.536159517526988e-05}
+within RUN_SCRIPT_ERR_rate {'n_tasks': 131, 'mean_resolved': 0.0759592800528427, 'mean_unresolved': 0.09560820412838275, 'median_diff': -0.005263157894736831, 'frac_tasks_resolved_higher': 0.3893129770992366, 'frac_tasks_resolved_lower': 0.5038167938931297, 'wilcoxon_p': 0.012341177952246948}
+within EDIT_rate {'n_tasks': 131, 'mean_resolved': 0.17152705264002163, 'mean_unresolved': 0.1831839051559856, 'median_diff': 0.0, 'frac_tasks_resolved_higher': 0.48854961832061067, 'frac_tasks_resolved_lower': 0.4961832061068702, 'wilcoxon_p': 0.34288007223449424}
+within VIEW_FILE_rate {'n_tasks': 131, 'mean_resolved': 0.30600063907133607, 'mean_unresolved': 0.32681930000479564, 'median_diff': -0.01666666666666672, 'frac_tasks_resolved_higher': 0.4580152671755725, 'frac_tasks_resolved_lower': 0.5419847328244275, 'wilcoxon_p': 0.11718137695696447}
+within n_actions {'n_tasks': 131, 'mean_resolved': 20.50150248394523, 'mean_unresolved': 24.17774748576275, 'median_diff': -3.6428571428571423, 'frac_tasks_resolved_higher': 0.3282442748091603, 'frac_tasks_resolved_lower': 0.6641221374045801, 'wilcoxon_p': 0.0008752115994094487}
+within finished {'n_tasks': 131, 'mean_resolved': 0.9140494365685206, 'mean_unresolved': 0.5460559796437658, 'median_diff': 0.19999999999999996, 'frac_tasks_resolved_higher': 0.5419847328244275, 'frac_tasks_resolved_lower': 0.061068702290076333, 'wilcoxon_p': 3.723951357361612e-11}
+{
+ "n_trajectories": 6055,
+ "n_tasks": 2438,
+ "resolved_rate": 0.08109000825763832,
+ "n_resolved": 491,
+ "empty_patch_rate": 0.3930635838150289,
+ "runs": {
+  "gpt-4o-2024-08-06_maxiter_50_N_v2.1-no-hint-train-t1-run_1": 2429,
+  "gpt-4o-2024-08-06_maxiter_50_N_v2.1-no-hint-train-t0-run_1": 2020,
+  "gpt-4o-2024-08-06_maxiter_30_N_v2.1-no-hint-train-t04-run_1": 230,
+  "gpt-4o-2024-08-06_maxiter_30_N_v2.1-no-hint-train-t03-run_1": 230,
+  "gpt-4o-2024-08-06_maxiter_30_N_v2.1-no-hint-train-t08-run_1": 230,
+  "gpt-4o-2024-08-06_maxiter_30_N_v2.1-no-hint-train-t0-run_1": 230,
+  "gpt-4o-2024-08-06_maxiter_30_N_v2.1-no-hint-train-t02-run_1": 229,
+  "claude-3-5-sonnet-20241022_maxiter_50_N_v2.1-no-hint-run_1": 229,
+  "gpt-4o-2024-08-06_maxiter_30_N_v2.1-no-hint-train-t05-run_1": 228
+ },
+ "token_totals": {
+  "VIEW_DIR": 4007,
+  "VIEW_FILE": 37652,
+  "EDIT": 19286,
+  "INSERT": 2502,
+  "UNDO": 1387,
+  "CREATE_SCRIPT": 4246,
+  "CREATE_FILE": 659,
+  "RUN_SCRIPT_OK": 6080,
+  "RUN_SCRIPT_ERR": 9553,
+  "RUN_TESTS": 84,
+  "SEARCH": 4652,
+  "NAV": 1565,
+  "INSTALL": 478,
+  "OTHER_BASH": 2061,
+  "REPEAT": 9914,
+  "FINISH": 2756
+ },
+ "median_actions": 13.0,
+ "empty_patch_finished_rate": 0.11680672268907563,
+ "nonempty_finished_rate": 0.6742857142857143,
+ "n_actions_total": 106882,
+ "repeat_share": 0.09275649782002582,
+ "run_tests_share": 0.0007859134372485545,
+ "run_script_share": 0.1462641043393649,
+ "frac_with_3plus_repeats_in_a_row": 0.36218001651527665,
+ "frac_with_3plus_repeats_empty_patch": 0
